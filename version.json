@@ -1,1 +1,7 @@
-
+{
+  "version": "1.0.0",
+  "release_notes": "TextureSwitcher 初回リリース",
+  "app_download_url": "",
+  "packs_download_url": "",
+  "minimum_supported_version": "1.0.0"
+}
