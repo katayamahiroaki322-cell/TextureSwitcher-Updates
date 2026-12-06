@@ -1,7 +1,7 @@
+
 {
-  "version": "1.0.0",
-  "release_notes": "TextureSwitcher 初回リリース",
+  "version": "0.9.3-preview",
+  "release_notes": "自動アップデート機能のテスト",
   "app_download_url": "",
-  "packs_download_url": "",
-  "minimum_supported_version": "1.0.0"
+  "minimum_supported_version": "0.9.2-preview"
 }
