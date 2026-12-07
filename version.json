@@ -3,7 +3,7 @@
   "version": "0.9.3-preview",
   "release_notes": "自動アップデート機能のテスト",
   "app_download_url": "https://github.com/katayamahiroaki322-cell/TextureSwitcher-Updates/releases/download/v0.9.3-preview/TextureSwitcherSetup.exe",
-  "app_download_sha256": "d1f48eeda9f131048b4887aeccb98118d0fcb0f20869092a7ea5557656049fc8",
+  "app_download_sha256": "85f1517e85b79aedc40afe7ec4974e69b07138b0407229f51e5d2809bec1678f",
   "packs_download_url": "",
-  "minimum_supported_version": "0.9.2-preview"
+  "minimum_supported_version": "0.9.3-preview"
 }
