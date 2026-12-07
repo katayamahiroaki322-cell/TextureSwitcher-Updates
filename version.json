@@ -3,7 +3,7 @@
   "version": "0.9.3-preview",
   "release_notes": "冬用テクスチャを追加、",
   "app_download_url": "https://github.com/katayamahiroaki322-cell/TextureSwitcher-Updates/releases/download/v0.9.3-preview/TextureSwitcherSetup.exe",
-  "app_download_sha256": "a41a2f39015f84a050f2f2cee158d04aee754279d62b430fe8f24a910e6b9d22",
+  "app_download_sha256": "8a6dba83cef6517cc840cccbbcfe10bd7b07206d25896326be88474c436f7627",
   "packs_download_url": "",
   "minimum_supported_version": "0.9.3-preview"
 }
